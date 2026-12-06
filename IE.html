@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UNL | Pedagogía de las Ciencias Experimentales Informática - U.E. Marista</title>
+
+  <!-- Fuentes Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <!-- Iconos FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Hoja de estilos externa -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Barra superior decorativa institucional -->
+  <div class="top-accent-bar"></div>
+
+  <!-- ENCABEZADO INSTITUCIONAL UNL -->
+  <header class="institutional-header">
+    <div class="header-container">
+      <!-- Escudo UNL -->
+       <div class="unl-crest-wrapper" title="Universidad Nacional de Loja - Fundada en 1859">
+        <img src="img/LOGO.png" alt="Escudo Oficial Universidad Nacional de Loja" class="unl-crest-img" />
+      </div>
+
+      <!-- Texto Universidad Nacional de Loja -->
+      <div class="unl-name-block">
+        <span>Universidad</span>
+        <span>Nacional</span>
+        <span>de Loja</span>
+      </div>
+
+      <!-- Separador vertical sutil -->
+      <div class="header-divider"></div>
+
+      <!-- Logotipo manuscrito UNL -->
+      <div class="unl-script-logo" aria-label="UNL">
+        <svg viewBox="0 0 175 95" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="script-path"
+            d="M26 24 C20 45, 16 64, 24 68 C32 72, 46 48, 54 26 C49 48, 46 64, 52 68 C57 71, 64 56, 70 36 C67 52, 65 66, 66 68 C73 50, 84 35, 92 38 C98 40, 91 63, 97 67 C104 71, 118 52, 132 14 C124 42, 118 62, 127 67 C135 71, 148 61, 158 51"
+            stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path class="script-underline" d="M12 83 Q88 73 162 79" stroke="#ffffff" stroke-width="4.5"
+            stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <!-- Título de la Carrera -->
+      <div class="career-title-block">
+        <h1>
+          CARRERA DE PEDAGOGÍA DE LAS CIENCIAS<br />
+          EXPERIMENTALES INFORMÁTICA
+        </h1>
+      </div>
+    </div>
+  </header>
+
+  <!-- BARRA DE NAVEGACIÓN SÚPER DINÁMICA -->
+  <nav class="dynamic-navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-mini-brand" id="navMiniBrand" onclick="navigateTo('inicio')">
+        <span class="mini-badge">UNL</span>
+        <span class="mini-text">Informática Educativa</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <div class="nav-magic-line" id="magicLine"></div>
+        <li>
+          <a href="index.html" class="nav-item active">
+            <i class="fa-solid fa-house-chimney"></i>
+            <span>Inicio</span>
+          </a>
+        </li>
+        <li>
+          <a href="IE.html" class="nav-item">
+            <i class="fa-solid fa-school"></i>
+            <span>Institución Educativa</span>
+          </a>
+        </li>
+        <li>
+          <a href="tradicion.html" class="nav-item">
+            <i class="fa-solid fa-landmark"></i>
+            <span>Biblioteca</span>
+          </a>
+        </li>
+        </li>
+        <li>
+          <a href="autores.html" class="nav-item">
+            <i class="fa-solid fa-users-gear"></i>
+            <span>Autores</span>
+          </a>
+        </li>
+        <li>
+          <a href="juegos.html" class="nav-item">
+            <i class="fa-solid fa-users-gear"></i>
+            <span>Juegos interactivos</span>
+          </a>
+        </li>
+      </ul>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL DINÁMICO -->
+  <main class="main-viewport">
+
+    <!-- ==================== SECCIÓN 1: INICIO ==================== -->
+    <main class="main-viewport">
+      <section class="page-section active-section">
+        <div class="inst-dynamic-container">
+
+          <!-- Encabezado Animado -->
+          <div class="inst-hero-banner reveal-up">
+            <span class="badge-paltas">
+              <i class="fa-solid fa-location-dot"></i> Cantón Paltas • Provincia de Loja
+            </span>
+            <h2>UNIDAD EDUCATIVA FISCOMISIONAL MARISTA</h2>
+            <div class="animated-underline"></div>
+          </div>
+        </main>
+
+          <!-- Diseño Dividido Súper Dinámico -->
+          <div class="dynamic-split-layout">
+
+            <!-- COLUMNA IZQUIERDA: Contenido Interactivo -->
+            <div class="left-interactive-column">
+
+              <!-- Bloque 1: Reseña General (Activa Vista 1 en la imagen) -->
+              <article class="story-block active-block" data-scene="0">
+                <div class="block-header">
+                  <span class="step-number">01</span>
+                  <h3>Identidad y Modelo Pedagógico</h3>
+                </div>
+                <p class="justify-text">
+                  La <strong>Unidad Educativa Fiscomisional Marista</strong> está ubicada en el cantón Paltas, provincia
+                  de Loja. La institución maneja grados desde <strong> Básica elemental hasta Bachillerato General Unificado</strong>. Su modelo educativo se basa en la <strong>pedagogía del amor</strong>, alejándose de métodos
+                  tradicionales rígidos para enfocarse en una formación integral.
+                </p>
+                <div class="quick-badges">
+                  <span><i class="fa-solid fa-child-reaching"></i> Básica a Bachillerato </span>
+                  <span><i class="fa-solid fa-heart"></i> Pedagogía del Amor</span>
+                  <span><i class="fa-solid fa-graduation-cap"></i> Formación Integral</span>
+                </div>
+              </article>
+
+              <!-- Bloque 2: Pilares Fundamentales Interactivos (Activa Vista 2 en la imagen) -->
+              <article class="story-block" data-scene="1">
+                <div class="block-header">
+                  <span class="step-number">02</span>
+                  <h3>Pilares Fundamentales</h3>
+                </div>
+                <p class="sub-instruction">Selecciona cada pilar que rige nuestra comunidad estudiantil:</p>
+
+                <div class="interactive-pillars">
+                  <div class="pillar-card active" onclick="togglePillarCard(this, 0)">
+                    <div class="pillar-top">
+                      <div class="p-icon"><i class="fa-solid fa-people-group"></i></div>
+                      <h4>Espíritu de familia</h4>
+                      <i class="fa-solid fa-plus p-plus"></i>
+                    </div>
+                    <div class="pillar-expand">
+                      <p>Fomento de la unión entre docentes, alumnos y padres, creando un hogar educativo
+                        basado en la confianza, el respeto mutuo y la cercanía fraterna.</p>
+                    </div>
+                  </div>
+
+                  <div class="pillar-card" onclick="togglePillarCard(this, 1)">
+                    <div class="pillar-top">
+                      <div class="p-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                      <h4>Sencillez y humildad</h4>
+                      <i class="fa-solid fa-plus p-plus"></i>
+                    </div>
+                    <div class="pillar-expand">
+                      <p>Valores centrales del estilo marista heredados de San Marcelino Champagnat,
+                        promoviendo la autenticidad y el servicio desinteresado a los demás.</p>
+                    </div>
+                  </div>
+
+                  <div class="pillar-card" onclick="togglePillarCard(this, 2)">
+                    <div class="pillar-top">
+                      <div class="p-icon"><i class="fa-solid fa-dove"></i></div>
+                      <h4>Presencia de María</h4>
+                      <i class="fa-solid fa-plus p-plus"></i>
+                    </div>
+                    <div class="pillar-expand">
+                      <p>Inspiración en la figura de la Virgen María para el acompañamiento de los jóvenes,
+                        guiando su crecimiento humano y espiritual con ternura.</p>
+                    </div>
+                  </div>
+                </div>
+   <script>
+  // Función para desplegar los Pilares Fundamentales (02)
+  function togglePillarCard(card, index) {
+    document.querySelectorAll('.pillar-card').forEach((c) => {
+      c.classList.remove('active');
+    });
+    card.classList.add('active');
+  }
+
+  // Función para cambiar entre Misión y Visión (03)
+  function changeInstTab(tab, index) {
+    const glider = document.getElementById('mvGlider');
+    if (glider) {
+      glider.style.transform = `translateX(${index * 100}%)`;
+    }
+
+    document.querySelectorAll('.s-tab').forEach((btn, i) => {
+      btn.classList.toggle('active', i === index);
+    });
+
+    document.querySelectorAll('.tab-panel').forEach((panel) => {
+      panel.classList.remove('active');
+    });
+
+    const activePanel = document.getElementById('panel-' + tab);
+    if (activePanel) {
+      activePanel.classList.add('active');
+    }
+  }
+</script>
+</body>
+              <!-- Bloque 3: Misión y Visión con Pestañas Deslizantes (Activa Vista 3 en la imagen) -->
+              <article class="story-block" data-scene="2">
+                <div class="block-header">
+                  <span class="step-number">03</span>
+                  <h3>Horizonte Institucional</h3>
+                </div>
+
+                <div class="sliding-tabs">
+                  <div class="tab-glider" id="mvGlider"></div>
+                  <button type="button" class="s-tab active" onclick="changeInstTab('mision', 0)">
+                    <i class="fa-solid fa-compass"></i> Misión
+                  </button>
+                  <button type="button" class="s-tab" onclick="changeInstTab('vision', 1)">
+                    <i class="fa-solid fa-rocket"></i> Visión
+                  </button>
+                </div>
+
+                <div class="tab-panels-wrapper">
+                  <div id="panel-mision" class="tab-panel active">
+                    <p class="justify-text">
+                      La Unidad Educativa Fiscomisional Marista de Catacocha,
+                      es una institución fiscomisional de educación formal
+                      orientada por los principios de la pedagogía Marista,
+                      heredada de nuestro fundador San Marcelino Champagnat,
+                      ofrece una Educación evangelizadora que construya una
+                      sociedad más justa y que responda a las necesidades y
+                      problemáticas del contexto histórico y sociocultural,
+                      promueve el desarrollo humano integral a través de
+                      procesos pedagógicos caracterizados por la creación de un
+                      ambiente de familia, sencillo y participativo, a formación
+                      en valores y la formación académica, con el fin de brindar
+                      un servicio de calidad a la niñez y juventud menos
+                      favorecida.
+                    </p>
+                  </div>
+
+                  <div id="panel-vision" class="tab-panel">
+                    <p class="justify-text">
+                      La institución educativa se proyecta hacia el año
+                      2023, a integrar, acompañar, promover y evaluar el
+                      proceso de maduración humana de cada estudiante en todo
+                      el contexto educativo e insertar en la labor docente a
+                      inclusión, la práctica y vivencia de los valores
+                      evangélicos, excelencia educativa, convivencia fraterna y
+                      el mejoramiento de gestión educativa con una propuesta
+                      curricular innovadora. Aprovechar el uso adecuado de las
+                      nuevas tecnologías de la información y comunicación
+                      como una herramienta elemental y soporte didáctico en el
+                      aula, que promueva la investigación, participación e
+                      interdisciplinar en el desarrollo de destrezas y
+                      competencias inherentes a los estándares educativos.
+                    </p>
+                  </div>
+                </div>
+              </article>
+            </div>
+<script>
+  function changeInstTab(tab, index) {
+    // 1. Mueve el cuadro naranja hacia Misión (0) o Visión (1)
+    const glider = document.getElementById('mvGlider');
+    if (glider) {
+      glider.style.transform = `translateX(${index * 100}%)`;
+    }
+
+    // 2. Cambia el estado activo del botón
+    document.querySelectorAll('.s-tab').forEach((btn, i) => {
+      btn.classList.toggle('active', i === index);
+    });
+
+    // 3. Oculta Misión y muestra Visión
+    document.querySelectorAll('.tab-panel').forEach((panel) => {
+      panel.classList.remove('active');
+    });
+
+    const activePanel = document.getElementById('panel-' + tab);
+    if (activePanel) {
+      activePanel.classList.add('active');
+    }
+  }
+</script>
+</body>
+            <!-- COLUMNA DERECHA: Visor Multimedia Sticky con Efecto 3D -->
+            <aside class="right-sticky-column">
+              <div class="showcase-card" id="tiltCard">
+                <div class="showcase-image-box">
+                  <!-- AQUÍ COLOCAS TU IMAGEN REAL DEL COLEGIO (ej: src="img/colegio-marista.jpg") -->
+                  <img id="dynamicCampusImg" src="Marista.jpg"
+                    alt="Unidad Educativa Fiscomisional Marista de Catacocha">
+
+                  <div class="image-gradient-overlay"></div>
+
+                  <!-- Etiqueta flotante dinámica -->
+                  <div class="floating-scene-tag" id="sceneTag">
+                    <i class="fa-solid fa-school"></i> Infraestructura • Catacocha
+                  </div>
+                </div>
+
+                <div class="showcase-footer">
+                  <h4 id="sceneTitle">Campus U.E. Fiscomisional Marista</h4>
+                  <p id="sceneSubtitle">Cantón Paltas, Loja • Educación con carisma y calidad humana.</p>
+
+                  <!-- Indicadores de escena interactivos -->
+                  <div class="scene-dots">
+                    <button class="dot active" onclick="setScene(0)" title="Vista Campus"></button>
+                    <button class="dot" onclick="setScene(1)" title="Vista Pilares"></button>
+                    <button class="dot" onclick="setScene(2)" title="Vista Innovación TIC"></button>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>  
+        </div>    
+      </section>
+
+     <footer class="institutional-footer">
+    <div class="footer-top-wave"></div>
+    <div class="footer-container">
+      <div class="footer-col brand-col">
+        <div class="footer-logos">
+          <span class="footer-unl-badge">UNL</span>
+          <div>
+            <strong>Universidad Nacional de Loja</strong>
+            <small>Fundada en 1859 • Loja, Ecuador</small>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Carrera de Pedagogía de las Ciencias Experimentales Informática. Proyecto académico de difusión cultural sobre la Unidad Educativa Fiscomisional Marista de Catacocha.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegación Rápida</h4>
+        <ul>
+          <li><a href="index.html" onclick="navigateTo('inicio')">Inicio</a></li>
+          <li><a href="IE.html" onclick="navigateTo('institucion')">Institución Educativa</a></li>
+          <li><a href="#tradicion" onclick="navigateTo('tradicion')">Tradición</a></li>
+          <li><a href="#video" onclick="navigateTo('video')">Video de la Tradición</a></li>
+          <li><a href="#autores" onclick="navigateTo('autores')">Autores</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Información Académica</h4>
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-building-columns"></i> Facultad de la Educación, el Arte y la Comunicación</li>
+          <li><i class="fa-solid fa-location-dot"></i> Ciudad Universitaria Guillermo Falconí, Loja</li>
+          <li><i class="fa-solid fa-school"></i> U.E. Fiscomisional Marista - Cantón Paltas</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <p>&copy; 2026 <strong>Universidad Nacional de Loja (UNL)</strong> — Carrera de Pedagogía de las Ciencias Experimentales Informática. Todos los derechos reservados.</p>
+        <p class="footer-sub-copy">Desarrollado con fines educativos y de preservación cultural • Catacocha - Loja, Ecuador.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL INTERACTIVO PARA DETALLES -->
+  <div class="custom-modal" id="detailModal" onclick="closeModalOnBg(event)">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+      <div id="modalBodyContent"></div>
+    </div>
+  </div>
+</body>
+<!-- =====================================================================
+       ESTILOS DIRECTOS DEL PERSONAJE (ARRIBA A LA DERECHA, QUIETO AL BAJAR)
+       ===================================================================== -->
+  <style>
+    body {
+      position: relative;
+    }
+
+    .guia-virtual-wrapper {
+      position: absolute !important;
+      top: 95px !important;   /* Queda justo debajo de tu barra de menú blanca */
+      right: 25px !important;
+      left: auto !important;
+      bottom: auto !important;
+      z-index: 99999 !important;
+      display: flex !important;
+      flex-direction: row !important;
+      align-items: center !important;
+      gap: 14px !important;
+    }
+
+    .guia-burbuja {
+      background: #ffffff !important;
+      border: 2px solid #1b3650 !important;
+      border-radius: 18px 18px 4px 18px !important;
+      padding: 14px 34px 12px 16px !important;
+      max-width: 260px !important;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2) !important;
+      position: relative !important;
+      color: #1e293b !important;
+      font-family: 'Inter', sans-serif !important;
+      font-size: 0.85rem !important;
+      line-height: 1.4 !important;
+      text-align: left !important;
+    }
+
+    .guia-burbuja.oculta {
+      display: none !important;
+    }
+
+    .guia-burbuja p {
+      margin: 0 0 6px 0 !important;
+      font-weight: 600 !important;
+      color: #1e293b !important;
+    }
+
+    .guia-tip {
+      display: block !important;
+      font-size: 0.72rem !important;
+      color: #ff7b00 !important;
+      font-weight: 700 !important;
+    }
+
+    .guia-cerrar-msg {
+      position: absolute !important;
+      top: 8px !important;
+      right: 8px !important;
+      background: #f1f5f9 !important;
+      border: none !important;
+      border-radius: 50% !important;
+      width: 22px !important;
+      height: 22px !important;
+      cursor: pointer !important;
+      color: #475569 !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      font-size: 0.75rem !important;
+    }
+
+    .guia-cerrar-msg:hover {
+      background: #fee2e2 !important;
+      color: #dc2626 !important;
+    }
+
+    .guia-personaje {
+      width: 115px !important;
+      height: 135px !important;
+      cursor: pointer !important;
+      flex-shrink: 0 !important;
+      transition: transform 0.25s ease !important;
+    }
+
+    .guia-personaje:hover {
+      transform: scale(1.07) !important;
+    }
+
+    .guia-personaje img {
+      width: 50% !important;
+      height: 50% !important;
+      object-fit: contain !important;
+      display: block !important;
+      filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.25)) !important;
+    }
+  </style>
+
+  <!-- =====================================================================
+       HTML + JS DEL PERSONAJE INTERACTIVO
+       ===================================================================== -->
+  <div class="guia-virtual-wrapper" id="guiaVirtual">
+    <div class="guia-burbuja" id="guiaBurbuja">
+      <button type="button" class="guia-cerrar-msg" onclick="ocultarBurbuja(event)" title="Ocultar mensaje">✕</button>
+      <p id="guiaTexto">¡Hola! Bienvenido a la U.E. Fiscomisional Marista de Catacocha.</p>
+      <span class="guia-tip">Haz clic en mí para otra frase</span>
+    </div>
+
+    <div class="guia-personaje" onclick="cambiarFraseGuia()" title="¡Haz clic para escuchar otro dato!">
+      <!-- MANTIENE LA MISMA RUTA DE IMAGEN QUE YA TE FUNCIONA -->
+      <img src="Marcelino.png" alt="San Marcelino Champagnat Guía" />
+    </div>
+  </div>
+
+  <script>
+    const frasesGuia = [
+      "¡Hola! Bienvenido a la U.E. Fiscomisional Marista de Catacocha.",
+      "«Para educar a los niños, hay que amarlos a todos por igual» — San Marcelino Champagnat.",
+      "¿Sabías que Catacocha es Patrimonio Cultural del Ecuador?",
+      "El Intercambio de Imágenes Religiosas fortalece la hermandad y la fe en Paltas.",
+      "Explora nuestra Biblioteca de Tradiciones y pon a prueba lo aprendido en los juegos."
+    ];
+
+    let indiceFraseActual = 0;
+
+    function cambiarFraseGuia() {
+      const burbuja = document.getElementById('guiaBurbuja');
+      const texto = document.getElementById('guiaTexto');
+      if (!burbuja || !texto) return;
+
+      burbuja.classList.remove('oculta');
+      indiceFraseActual = (indiceFraseActual + 1) % frasesGuia.length;
+      texto.textContent = frasesGuia[indiceFraseActual];
+    }
+
+    function ocultarBurbuja(event) {
+      if (event) event.stopPropagation();
+      const burbuja = document.getElementById('guiaBurbuja');
+      if (burbuja) burbuja.classList.add('oculta');
+    }
+
+    setInterval(() => {
+      const burbuja = document.getElementById('guiaBurbuja');
+      if (burbuja && !burbuja.classList.contains('oculta')) {
+        cambiarFraseGuia();
+      }
+    }, 8000);
+  </script>
+</html>

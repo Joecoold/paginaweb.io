@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juego 2: Memoria de Símbolos | U.E. Fiscomisional Marista</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+<div class="top-accent-bar"></div>
+
+  <header class="institutional-header">
+    <div class="header-container">
+      <!-- Escudo UNL -->
+      <div class="unl-crest-wrapper" title="Universidad Nacional de Loja - Fundada en 1859">
+        <img src="img/LOGO.png" alt="Escudo Oficial Universidad Nacional de Loja" class="unl-crest-img" />
+      </div>
+
+      <!-- Texto Universidad Nacional de Loja -->
+      <div class="unl-name-block">
+        <span>Universidad</span>
+        <span>Nacional</span>
+        <span>de Loja</span>
+      </div>
+
+      <!-- Separador vertical sutil -->
+      <div class="header-divider"></div>
+
+      <!-- Logotipo manuscrito UNL -->
+      <div class="unl-script-logo" aria-label="UNL">
+        <svg viewBox="0 0 175 95" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="script-path"
+            d="M26 24 C20 45, 16 64, 24 68 C32 72, 46 48, 54 26 C49 48, 46 64, 52 68 C57 71, 64 56, 70 36 C67 52, 65 66, 66 68 C73 50, 84 35, 92 38 C98 40, 91 63, 97 67 C104 71, 118 52, 132 14 C124 42, 118 62, 127 67 C135 71, 148 61, 158 51"
+            stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path class="script-underline" d="M12 83 Q88 73 162 79" stroke="#ffffff" stroke-width="4.5"
+            stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <!-- Título de la Carrera -->
+      <div class="career-title-block">
+        <h1>
+          CARRERA DE PEDAGOGÍA DE LAS CIENCIAS<br />
+          EXPERIMENTALES INFORMÁTICA
+        </h1>
+      </div>
+    </div>
+  </header>
+
+  <!-- BARRA DE NAVEGACIÓN CON BOTONES VISIBLES -->
+  <nav class="dynamic-navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-mini-brand" id="navMiniBrand" onclick="window.location.href='index.html'">
+        <span class="mini-badge">UNL</span>
+        <span class="mini-text">Informática Educativa</span>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <div class="nav-magic-line" id="magicLine"></div>
+        <li>
+          <a href="index.html" class="nav-item">
+            <i class="fa-solid fa-house-chimney"></i>
+            <span>Inicio</span>
+          </a>
+        </li>
+        <li>
+          <a href="IE.html" class="nav-item">
+            <i class="fa-solid fa-school"></i>
+            <span>Institución Educativa</span>
+          </a>
+        </li>
+        <li>
+          <a href="tradicion.html" class="nav-item active">
+            <i class="fa-solid fa-landmark"></i>
+            <span>Biblioteca</span>
+          </a>
+        </li>
+        <li>
+          <a href="autores.html" class="nav-item">
+            <i class="fa-solid fa-users-gear"></i>
+            <span>Autores</span>
+          </a>
+        </li>
+        <li>
+          <a href="juegos.html" class="nav-item">
+            <i class="fa-solid fa-users-gear"></i>
+            <span>Juegos interactivos</span>
+          </a>
+        </li>
+      </ul>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+  </nav>
+
+  <!-- CONTENIDO DE TU NUEVA PÁGINA -->
+  <main class="main-viewport">
+    <section class="biblioteca-tradiciones-section">
+
+      <!-- ENCABEZADO SUPERIOR BLANCO -->
+      <div class="biblio-header-card">
+        <h2>Sección de juegos</h2>
+        <p>Pon a aprueba lo aprendido mediante pequeños juegos interactivos</p>
+      </div>
+  <main class="main-viewport">
+    <section class="cuadros-contenedor">
+      <div class="cuadro-blanco juego-container">
+        
+        <!-- BARRA DE PROGRESO Y NAVEGACIÓN ENTRE JUEGOS -->
+        <div class="ruta-juegos-header">
+          <div class="ruta-info">
+            <span class="ruta-badge"><i class="fa-solid fa-gamepad"></i> Ruta de Aprendizaje Interactivo</span>
+            <span class="ruta-porcentaje" id="rutaPorcentajeText">Progreso de ruta: 0% completado</span>
+          </div>
+
+          <div class="ruta-barra-bg">
+            <div class="ruta-barra-fill" id="rutaBarraFill" style="width: 10%;"></div>
+          </div>
+
+          <div class="ruta-nodos">
+            <a href="juego1.html" class="nodo-juego" id="nodo1">
+              <span class="nodo-circulo">1</span>
+              <span class="nodo-titulo">Trivia Cultural</span>
+            </a>
+            <a href="juego2.html" class="nodo-juego activo" id="nodo2">
+              <span class="nodo-circulo">2</span>
+              <span class="nodo-titulo">Memoria de Símbolos</span>
+            </a>
+            <a href="juego3.html" class="nodo-juego" id="nodo3">
+              <span class="nodo-circulo">3</span>
+              <span class="nodo-titulo">Ordena la Historia</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- ÁREA DEL JUEGO 2: MEMORIA -->
+        <div id="memoriaBox">
+          <div class="trivia-hud">
+            <div class="hud-item">
+              <i class="fa-solid fa-clone"></i>
+              <span id="parejasContador">Parejas: 0 de 6</span>
+            </div>
+            <div class="hud-item timer-pill">
+              <i class="fa-solid fa-hand-pointer"></i>
+              <span id="movimientosContador">Intentos: 0</span>
+            </div>
+            <button type="button" class="btn-juego-secundario" style="padding: 7px 14px; font-size: 0.8rem;" onclick="iniciarMemoria()">
+              <i class="fa-solid fa-rotate-right"></i> Mezclar
+            </button>
+          </div>
+
+          <h2 class="trivia-pregunta" style="margin-bottom: 18px;">
+            Encuentra las 6 parejas de nuestra tradición paltense
+          </h2>
+
+          <!-- Tablero de 12 cartas (6 pares) -->
+          <div class="memoria-grid" id="memoriaGrid"></div>
+
+          <!-- Dato cultural dinámico al encontrar cada pareja -->
+          <div class="memoria-dato-bar" id="memoriaDato">
+            Haz clic en dos cartas para descubrir los elementos del Intercambio de Imágenes Religiosas.
+          </div>
+        </div>
+
+        <!-- PANTALLA FINAL DEL JUEGO 2 -->
+        <div class="trivia-resultado" id="memoriaResultado" style="display: none;">
+          <div class="trofeo-icon"><i class="fa-solid fa-medal"></i></div>
+          <h2>¡Nivel 2 Completado!</h2>
+          <p>Has conectado todos los símbolos y valores del Intercambio de Imágenes Religiosas.</p>
+          <div class="resultado-stats">
+            <span id="statParejasFinal">Parejas: 6/6</span>
+            <span id="statIntentosFinal">Total de intentos: 0</span>
+          </div>
+          <div class="resultado-acciones">
+            <button type="button" class="btn-juego-secundario" onclick="iniciarMemoria()">
+              <i class="fa-solid fa-rotate-right"></i> Volver a jugar
+            </button>
+            <a href="juego3.html" class="btn-juego-primario">
+              Ir al Juego 3 <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const paresSimbolos = [
+      {
+        id: 'urna',
+        icono: 'fa-solid fa-church',
+        titulo: 'Imagen Sagrada',
+        dato: '¡Pareja encontrada! Las imágenes peregrinan en urnas adornadas con flores como signo de bendición.'
+      },
+      {
+        id: 'procesion',
+        icono: 'fa-solid fa-people-group',
+        titulo: 'Procesión Comunitaria',
+        dato: '¡Muy bien! Familias enteras caminan juntas acompañando el recorrido entre comunidades.'
+      },
+      {
+        id: 'musica',
+        icono: 'fa-solid fa-music',
+        titulo: 'Cantos y Banda',
+        dato: '¡Excelente! La música tradicional y los cánticos llenan de alegría el encuentro festivo.'
+      },
+      {
+        id: 'hermandad',
+        icono: 'fa-solid fa-hands-holding-child',
+        titulo: 'Hermandad Paltense',
+        dato: '¡Correcto! El intercambio fortalece los lazos de hospitalidad y solidaridad entre vecinos.'
+      },
+      {
+        id: 'fe',
+        icono: 'fa-solid fa-dove',
+        titulo: 'Fe y Devoción',
+        dato: '¡Genial! La espiritualidad y el amor a María unen a la comunidad educativa Marista y al pueblo.'
+      },
+      {
+        id: 'patrimonio',
+        icono: 'fa-solid fa-landmark',
+        titulo: 'Patrimonio de Catacocha',
+        dato: '¡Completado! Preservar estas costumbres mantiene viva la identidad cultural de Paltas.'
+      }
+    ];
+
+    let cartasBarajadas = [];
+    let cartasVolteadas = [];
+    let bloqueoTablero = false;
+    let parejasEncontradas = 0;
+    let intentos = 0;
+
+    function iniciarMemoria() {
+      parejasEncontradas = 0;
+      intentos = 0;
+      cartasVolteadas = [];
+      bloqueoTablero = false;
+
+      document.getElementById('memoriaBox').style.display = 'block';
+      document.getElementById('memoriaResultado').style.display = 'none';
+      document.getElementById('parejasContador').textContent = `Parejas: 0 de ${paresSimbolos.length}`;
+      document.getElementById('movimientosContador').textContent = 'Intentos: 0';
+      document.getElementById('memoriaDato').textContent = 'Haz clic en dos cartas para descubrir los elementos del Intercambio de Imágenes Religiosas.';
+
+      // Duplicar y mezclar las cartas
+      cartasBarajadas = [...paresSimbolos, ...paresSimbolos]
+        .sort(() => Math.random() - 0.5);
+
+      const grid = document.getElementById('memoriaGrid');
+      grid.innerHTML = '';
+
+      cartasBarajadas.forEach((item, index) => {
+        const carta = document.createElement('div');
+        carta.className = 'carta-memoria';
+        carta.dataset.id = item.id;
+        carta.dataset.dato = item.dato;
+        carta.dataset.index = index;
+
+        carta.innerHTML = `
+          <div class="carta-cara carta-reverso">
+            <i class="fa-solid fa-star-of-life"></i>
+            <span>Catacocha</span>
+          </div>
+          <div class="carta-cara carta-frente">
+            <i class="${item.icono}"></i>
+            <span>${item.titulo}</span>
+          </div>
+        `;
+
+        carta.addEventListener('click', () => voltearCarta(carta));
+        grid.appendChild(carta);
+      });
+
+      actualizarBarraRuta();
+    }
+
+    function voltearCarta(carta) {
+      if (bloqueoTablero) return;
+      if (carta.classList.contains('volteada') || carta.classList.contains('emparejada')) return;
+
+      carta.classList.add('volteada');
+      cartasVolteadas.push(carta);
+
+      if (cartasVolteadas.length === 2) {
+        intentos++;
+        document.getElementById('movimientosContador').textContent = `Intentos: ${intentos}`;
+        comprobarPareja();
+      }
+    }
+
+    function comprobarPareja() {
+      bloqueoTablero = true;
+      const [c1, c2] = cartasVolteadas;
+
+      if (c1.dataset.id === c2.dataset.id) {
+        c1.classList.add('emparejada');
+        c2.classList.add('emparejada');
+        parejasEncontradas++;
+
+        document.getElementById('parejasContador').textContent = `Parejas: ${parejasEncontradas} de ${paresSimbolos.length}`;
+        document.getElementById('memoriaDato').innerHTML = `<i class="fa-solid fa-circle-check" style="color:#16a34a;"></i> ${c1.dataset.dato}`;
+
+        cartasVolteadas = [];
+        bloqueoTablero = false;
+
+        if (parejasEncontradas === paresSimbolos.length) {
+          setTimeout(finalizarJuego2, 900);
+        }
+      } else {
+        setTimeout(() => {
+          c1.classList.remove('volteada');
+          c2.classList.remove('volteada');
+          cartasVolteadas = [];
+          bloqueoTablero = false;
+        }, 900);
+      }
+    }
+
+    function finalizarJuego2() {
+      document.getElementById('memoriaBox').style.display = 'none';
+      document.getElementById('memoriaResultado').style.display = 'block';
+      document.getElementById('statParejasFinal').textContent = `Parejas: ${parejasEncontradas}/${paresSimbolos.length}`;
+      document.getElementById('statIntentosFinal').textContent = `Total de intentos: ${intentos}`;
+
+      localStorage.setItem('juego2_completado', 'true');
+      actualizarBarraRuta();
+    }
+
+    function actualizarBarraRuta() {
+      let completados = 0;
+
+      if (localStorage.getItem('juego1_completado') === 'true') {
+        completados++;
+        const n1 = document.getElementById('nodo1');
+        if (n1) {
+          n1.classList.add('completado');
+          n1.querySelector('.nodo-circulo').innerHTML = '<i class="fa-solid fa-check"></i>';
+        }
+      }
+      if (localStorage.getItem('juego2_completado') === 'true') {
+        completados++;
+        const n2 = document.getElementById('nodo2');
+        if (n2) {
+          n2.classList.add('completado');
+          n2.querySelector('.nodo-circulo').innerHTML = '<i class="fa-solid fa-check"></i>';
+        }
+      }
+      if (localStorage.getItem('juego3_completado') === 'true') {
+        completados++;
+        const n3 = document.getElementById('nodo3');
+        if (n3) {
+          n3.classList.add('completado');
+          n3.querySelector('.nodo-circulo').innerHTML = '<i class="fa-solid fa-check"></i>';
+        }
+      }
+
+      const porcentaje = Math.round((completados / 3) * 100);
+      const fill = document.getElementById('rutaBarraFill');
+      const txt = document.getElementById('rutaPorcentajeText');
+      if (fill) fill.style.width = `${Math.max(porcentaje, 10)}%`;
+      if (txt) txt.textContent = `Progreso de ruta: ${porcentaje}% completado`;
+    }
+
+    document.addEventListener('DOMContentLoaded', iniciarMemoria);
+  </script>
+
+</body>
+</html>

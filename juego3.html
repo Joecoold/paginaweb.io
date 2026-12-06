@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juego 3: Ordena la Historia | U.E. Fiscomisional Marista</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+<div class="top-accent-bar"></div>
+
+  <header class="institutional-header">
+    <div class="header-container">
+      <!-- Escudo UNL -->
+      <div class="unl-crest-wrapper" title="Universidad Nacional de Loja - Fundada en 1859">
+        <img src="img/LOGO.png" alt="Escudo Oficial Universidad Nacional de Loja" class="unl-crest-img" />
+      </div>
+
+      <!-- Texto Universidad Nacional de Loja -->
+      <div class="unl-name-block">
+        <span>Universidad</span>
+        <span>Nacional</span>
+        <span>de Loja</span>
+      </div>
+
+      <!-- Separador vertical sutil -->
+      <div class="header-divider"></div>
+
+      <!-- Logotipo manuscrito UNL -->
+      <div class="unl-script-logo" aria-label="UNL">
+        <svg viewBox="0 0 175 95" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="script-path"
+            d="M26 24 C20 45, 16 64, 24 68 C32 72, 46 48, 54 26 C49 48, 46 64, 52 68 C57 71, 64 56, 70 36 C67 52, 65 66, 66 68 C73 50, 84 35, 92 38 C98 40, 91 63, 97 67 C104 71, 118 52, 132 14 C124 42, 118 62, 127 67 C135 71, 148 61, 158 51"
+            stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path class="script-underline" d="M12 83 Q88 73 162 79" stroke="#ffffff" stroke-width="4.5"
+            stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <!-- Título de la Carrera -->
+      <div class="career-title-block">
+        <h1>
+          CARRERA DE PEDAGOGÍA DE LAS CIENCIAS<br />
+          EXPERIMENTALES INFORMÁTICA
+        </h1>
+      </div>
+    </div>
+  </header>
+
+  <!-- BARRA DE NAVEGACIÓN CON BOTONES VISIBLES -->
+  <nav class="dynamic-navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-mini-brand" id="navMiniBrand" onclick="window.location.href='index.html'">
+        <span class="mini-badge">UNL</span>
+        <span class="mini-text">Informática Educativa</span>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <div class="nav-magic-line" id="magicLine"></div>
+        <li>
+          <a href="index.html" class="nav-item">
+            <i class="fa-solid fa-house-chimney"></i>
+            <span>Inicio</span>
+          </a>
+        </li>
+        <li>
+          <a href="IE.html" class="nav-item">
+            <i class="fa-solid fa-school"></i>
+            <span>Institución Educativa</span>
+          </a>
+        </li>
+        <li>
+          <a href="tradicion.html" class="nav-item active">
+            <i class="fa-solid fa-landmark"></i>
+            <span>Biblioteca</span>
+          </a>
+        </li>
+        <li>
+          <a href="autores.html" class="nav-item">
+            <i class="fa-solid fa-users-gear"></i>
+            <span>Autores</span>
+          </a>
+        </li>
+        <li>
+          <a href="juegos.html" class="nav-item">
+            <i class="fa-solid fa-users-gear"></i>
+            <span>Juegos interactivos</span>
+          </a>
+        </li>
+      </ul>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+  </nav>
+
+  <!-- CONTENIDO DE TU NUEVA PÁGINA -->
+  <main class="main-viewport">
+    <section class="biblioteca-tradiciones-section">
+
+      <!-- ENCABEZADO SUPERIOR BLANCO -->
+      <div class="biblio-header-card">
+        <h2>Sección de juegos</h2>
+        <p>Pon a aprueba lo aprendido mediante pequeños juegos interactivos</p>
+      </div>
+  <main class="main-viewport">
+    <section class="cuadros-contenedor">
+      <div class="cuadro-blanco juego-container">
+        
+        <!-- BARRA DE PROGRESO Y NAVEGACIÓN ENTRE JUEGOS -->
+        <div class="ruta-juegos-header">
+          <div class="ruta-info">
+            <span class="ruta-badge"><i class="fa-solid fa-gamepad"></i> Ruta de Aprendizaje Interactivo</span>
+            <span class="ruta-porcentaje" id="rutaPorcentajeText">Progreso de ruta: 0% completado</span>
+          </div>
+
+          <div class="ruta-barra-bg">
+            <div class="ruta-barra-fill" id="rutaBarraFill" style="width: 10%;"></div>
+          </div>
+
+          <div class="ruta-nodos">
+            <a href="juego1.html" class="nodo-juego" id="nodo1">
+              <span class="nodo-circulo">1</span>
+              <span class="nodo-titulo">Trivia Cultural</span>
+            </a>
+            <a href="juego2.html" class="nodo-juego" id="nodo2">
+              <span class="nodo-circulo">2</span>
+              <span class="nodo-titulo">Memoria de Símbolos</span>
+            </a>
+            <a href="juego3.html" class="nodo-juego activo" id="nodo3">
+              <span class="nodo-circulo">3</span>
+              <span class="nodo-titulo">Ordena la Historia</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- ÁREA DEL JUEGO 3: ORDENA LA SECUENCIA -->
+        <div id="secuenciaBox">
+          <div class="trivia-hud">
+            <div class="hud-item">
+              <i class="fa-solid fa-list-ol"></i>
+              <span>Nivel 3: Secuencia Histórica (9no EGB)</span>
+            </div>
+            <div class="hud-item timer-pill">
+              <i class="fa-solid fa-rotate"></i>
+              <span id="intentosSecuencia">Verificaciones: 0</span>
+            </div>
+          </div>
+
+          <h2 class="trivia-pregunta" style="margin-bottom: 14px;">
+            Reconstruye el proceso del Intercambio de Imágenes Religiosas
+          </h2>
+          <p class="secuencia-instruccion">
+            Arrastra las tarjetas o usa las flechas laterales para ordenar cronológicamente los <strong>5 momentos clave</strong> desde la organización comunitaria hasta su impacto cultural.
+          </p>
+
+          <!-- Lista dinámica de pasos desordenados -->
+          <div class="secuencia-lista" id="secuenciaLista"></div>
+
+          <div class="trivia-feedback" id="secuenciaFeedback" style="margin-bottom: 18px;"></div>
+
+          <div class="secuencia-acciones">
+            <button type="button" class="btn-juego-secundario" onclick="iniciarSecuencia()">
+              <i class="fa-solid fa-shuffle"></i> Desordenar de nuevo
+            </button>
+            <button type="button" class="btn-juego-primario" onclick="verificarSecuencia()">
+              <i class="fa-solid fa-check-double"></i> Comprobar Orden
+            </button>
+          </div>
+        </div>
+
+        <!-- PANTALLA FINAL DEL JUEGO 3 Y RUTA 100% -->
+        <div class="trivia-resultado" id="secuenciaResultado" style="display: none;">
+          <div class="trofeo-icon"><i class="fa-solid fa-crown"></i></div>
+          <h2>¡Ruta de Aprendizaje 100% Completada!</h2>
+          <p>Has reconstruido con éxito la secuencia histórica y cultural del Intercambio de Imágenes Religiosas en Catacocha.</p>
+          <div class="resultado-stats">
+            <span id="statSecuenciaFinal">Secuencia: 5/5 hitos ordenados</span>
+            <span id="statVerifFinal">Verificaciones usadas: 1</span>
+          </div>
+          <div class="resultado-acciones">
+            <button type="button" class="btn-juego-secundario" onclick="reiniciarRutaCompleta()">
+              <i class="fa-solid fa-rotate-left"></i> Reiniciar toda la ruta
+            </button>
+            <a href="index.html" class="btn-juego-primario">
+              Volver al Inicio <i class="fa-solid fa-house"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const pasosCorrectos = [
+      {
+        orden: 1,
+        titulo: "Acuerdo y preparación de la comunidad",
+        detalle: "Las parroquias y familias coordinan fechas, adornan las urnas peregrinas y organizan la acogida."
+      },
+      {
+        orden: 2,
+        titulo: "Salida y peregrinación acompañada entre sectores",
+        detalle: "La imagen sagrada parte en procesión con cantos, rezos y banda de pueblo hacia la comunidad vecina."
+      },
+      {
+        orden: 3,
+        titulo: "Encuentro festivo y bienvenida comunitaria",
+        detalle: "En los límites territoriales o plazas principales se produce el saludo fraternal entre ambas comunidades."
+      },
+      {
+        orden: 4,
+        titulo: "Celebración litúrgica y convivencia familiar",
+        detalle: "Se realiza la eucaristía, vigilias y espacios de compartir solidario que refuerzan el espíritu de familia."
+      },
+      {
+        orden: 5,
+        titulo: "Retorno y transmisión del patrimonio inmaterial",
+        detalle: "La imagen regresa a su templo de origen dejando renovados los lazos de identidad, fe y memoria colectiva en Paltas."
+      }
+    ];
+
+    let estadoActual = [];
+    let verificaciones = 0;
+    let indiceArrastrado = null;
+
+    function iniciarSecuencia() {
+      verificaciones = 0;
+      document.getElementById('intentosSecuencia').textContent = 'Verificaciones: 0';
+      document.getElementById('secuenciaBox').style.display = 'block';
+      document.getElementById('secuenciaResultado').style.display = 'none';
+
+      const fb = document.getElementById('secuenciaFeedback');
+      fb.style.display = 'none';
+
+      // Mezclar asegurando que no quede ya resuelto al inicio
+      do {
+        estadoActual = [...pasosCorrectos].sort(() => Math.random() - 0.5);
+      } while (estadoActual.every((item, idx) => item.orden === idx + 1));
+
+      renderizarLista();
+      actualizarBarraRuta();
+    }
+
+    function renderizarLista(marcarResultados = false) {
+      const lista = document.getElementById('secuenciaLista');
+      lista.innerHTML = '';
+
+      estadoActual.forEach((paso, index) => {
+        const item = document.createElement('div');
+        item.className = 'secuencia-item';
+        item.draggable = true;
+        item.dataset.index = index;
+
+        if (marcarResultados) {
+          if (paso.orden === index + 1) {
+            item.classList.add('paso-correcto');
+          } else {
+            item.classList.add('paso-incorrecto');
+          }
+        }
+
+        item.innerHTML = `
+          <div class="secuencia-pos">${index + 1}</div>
+          <div class="secuencia-contenido">
+            <h4>${paso.titulo}</h4>
+            <p>${paso.detalle}</p>
+          </div>
+          <div class="secuencia-controles">
+            <button type="button" class="btn-mover" title="Subir paso" ${index === 0 ? 'disabled' : ''} onclick="moverPaso(${index}, -1)">
+              <i class="fa-solid fa-chevron-up"></i>
+            </button>
+            <button type="button" class="btn-mover" title="Bajar paso" ${index === estadoActual.length - 1 ? 'disabled' : ''} onclick="moverPaso(${index}, 1)">
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+          </div>
+        `;
+
+        // Eventos Drag & Drop
+        item.addEventListener('dragstart', () => {
+          indiceArrastrado = index;
+          item.classList.add('arrastrando');
+        });
+
+        item.addEventListener('dragend', () => {
+          item.classList.remove('arrastrando');
+          indiceArrastrado = null;
+        });
+
+        item.addEventListener('dragover', (e) => {
+          e.preventDefault();
+        });
+
+        item.addEventListener('drop', (e) => {
+          e.preventDefault();
+          if (indiceArrastrado !== null && indiceArrastrado !== index) {
+            const movido = estadoActual.splice(indiceArrastrado, 1)[0];
+            estadoActual.splice(index, 0, movido);
+            renderizarLista(false);
+          }
+        });
+
+        lista.appendChild(item);
+      });
+    }
+
+    function moverPaso(index, direccion) {
+      const nuevoIndex = index + direccion;
+      if (nuevoIndex < 0 || nuevoIndex >= estadoActual.length) return;
+
+      const temp = estadoActual[index];
+      estadoActual[index] = estadoActual[nuevoIndex];
+      estadoActual[nuevoIndex] = temp;
+      renderizarLista(false);
+    }
+
+    function verificarSecuencia() {
+      verificaciones++;
+      document.getElementById('intentosSecuencia').textContent = `Verificaciones: ${verificaciones}`;
+
+      let aciertos = 0;
+      estadoActual.forEach((paso, idx) => {
+        if (paso.orden === idx + 1) aciertos++;
+      });
+
+      renderizarLista(true);
+
+      const fb = document.getElementById('secuenciaFeedback');
+      fb.style.display = 'block';
+
+      if (aciertos === pasosCorrectos.length) {
+        fb.style.background = '#dcfce7';
+        fb.style.color = '#14532d';
+        fb.innerHTML = '<i class="fa-solid fa-circle-check"></i> ¡Orden cronológico perfecto! Has completado los 5 hitos históricos.';
+
+        setTimeout(() => {
+          document.getElementById('secuenciaBox').style.display = 'none';
+          document.getElementById('secuenciaResultado').style.display = 'block';
+          document.getElementById('statVerifFinal').textContent = `Verificaciones usadas: ${verificaciones}`;
+
+          localStorage.setItem('juego3_completado', 'true');
+          actualizarBarraRuta();
+        }, 1200);
+      } else {
+        fb.style.background = '#fef3c7';
+        fb.style.color = '#92400e';
+        fb.innerHTML = `<i class="fa-solid fa-triangle-exclamation"></i> Tienes <strong>${aciertos} de ${pasosCorrectos.length}</strong> pasos en su posición exacta (marcados en verde). Reordena los rojos y vuelve a comprobar.`;
+      }
+    }
+
+    function actualizarBarraRuta() {
+      let completados = 0;
+
+      if (localStorage.getItem('juego1_completado') === 'true') {
+        completados++;
+        const n1 = document.getElementById('nodo1');
+        if (n1) {
+          n1.classList.add('completado');
+          n1.querySelector('.nodo-circulo').innerHTML = '<i class="fa-solid fa-check"></i>';
+        }
+      }
+      if (localStorage.getItem('juego2_completado') === 'true') {
+        completados++;
+        const n2 = document.getElementById('nodo2');
+        if (n2) {
+          n2.classList.add('completado');
+          n2.querySelector('.nodo-circulo').innerHTML = '<i class="fa-solid fa-check"></i>';
+        }
+      }
+      if (localStorage.getItem('juego3_completado') === 'true') {
+        completados++;
+        const n3 = document.getElementById('nodo3');
+        if (n3) {
+          n3.classList.add('completado');
+          n3.querySelector('.nodo-circulo').innerHTML = '<i class="fa-solid fa-check"></i>';
+        }
+      }
+
+      const porcentaje = Math.round((completados / 3) * 100);
+      const fill = document.getElementById('rutaBarraFill');
+      const txt = document.getElementById('rutaPorcentajeText');
+      if (fill) fill.style.width = `${Math.max(porcentaje, 10)}%`;
+      if (txt) txt.textContent = `Progreso de ruta: ${porcentaje}% completado`;
+    }
+
+    function reiniciarRutaCompleta() {
+      localStorage.removeItem('juego1_completado');
+      localStorage.removeItem('juego2_completado');
+      localStorage.removeItem('juego3_completado');
+      window.location.href = 'juego1.html';
+    }
+
+    document.addEventListener('DOMContentLoaded', iniciarSecuencia);
+  </script>
+
+</body>
+</html>

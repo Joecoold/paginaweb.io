@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juego 1: Trivia Cultural | U.E. Fiscomisional Marista</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Iconos FontAwesome (si tienes versión local, reemplaza esta línea por tu ruta local) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+<div class="top-accent-bar"></div>
+
+  <header class="institutional-header">
+    <div class="header-container">
+      <!-- Escudo UNL -->
+      <div class="unl-crest-wrapper" title="Universidad Nacional de Loja - Fundada en 1859">
+        <img src="img/LOGO.png" alt="Escudo Oficial Universidad Nacional de Loja" class="unl-crest-img" />
+      </div>
+
+      <!-- Texto Universidad Nacional de Loja -->
+      <div class="unl-name-block">
+        <span>Universidad</span>
+        <span>Nacional</span>
+        <span>de Loja</span>
+      </div>
+
+      <!-- Separador vertical sutil -->
+      <div class="header-divider"></div>
+
+      <!-- Logotipo manuscrito UNL -->
+      <div class="unl-script-logo" aria-label="UNL">
+        <svg viewBox="0 0 175 95" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="script-path"
+            d="M26 24 C20 45, 16 64, 24 68 C32 72, 46 48, 54 26 C49 48, 46 64, 52 68 C57 71, 64 56, 70 36 C67 52, 65 66, 66 68 C73 50, 84 35, 92 38 C98 40, 91 63, 97 67 C104 71, 118 52, 132 14 C124 42, 118 62, 127 67 C135 71, 148 61, 158 51"
+            stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path class="script-underline" d="M12 83 Q88 73 162 79" stroke="#ffffff" stroke-width="4.5"
+            stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <!-- Título de la Carrera -->
+      <div class="career-title-block">
+        <h1>
+          CARRERA DE PEDAGOGÍA DE LAS CIENCIAS<br />
+          EXPERIMENTALES INFORMÁTICA
+        </h1>
+      </div>
+    </div>
+  </header>
+
+  <!-- BARRA DE NAVEGACIÓN CON BOTONES VISIBLES -->
+  <nav class="dynamic-navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-mini-brand" id="navMiniBrand" onclick="window.location.href='index.html'">
+        <span class="mini-badge">UNL</span>
+        <span class="mini-text">Informática Educativa</span>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <div class="nav-magic-line" id="magicLine"></div>
+        <li>
+          <a href="index.html" class="nav-item">
+            <i class="fa-solid fa-house-chimney"></i>
+            <span>Inicio</span>
+          </a>
+        </li>
+        <li>
+          <a href="IE.html" class="nav-item">
+            <i class="fa-solid fa-school"></i>
+            <span>Institución Educativa</span>
+          </a>
+        </li>
+        <li>
+          <a href="tradicion.html" class="nav-item active">
+            <i class="fa-solid fa-landmark"></i>
+            <span>Biblioteca</span>
+          </a>
+        </li>
+        <li>
+          <a href="autores.html" class="nav-item">
+            <i class="fa-solid fa-users-gear"></i>
+            <span>Autores</span>
+          </a>
+        </li>
+        <li>
+          <a href="juegos.html" class="nav-item">
+            <i class="fa-solid fa-users-gear"></i>
+            <span>Juegos interactivos</span>
+          </a>
+        </li>
+      </ul>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+  </nav>
+
+  <!-- CONTENIDO DE TU NUEVA PÁGINA -->
+  <main class="main-viewport">
+    <section class="biblioteca-tradiciones-section">
+
+      <!-- ENCABEZADO SUPERIOR BLANCO -->
+      <div class="biblio-header-card">
+        <h2>Sección de juegos</h2>
+        <p>Pon a aprueba lo aprendido mediante pequeños juegos interactivos</p>
+      </div>
+
+
+  <main class="main-viewport">
+    <section class="cuadros-contenedor">
+      <div class="cuadro-blanco juego-container">
+        
+        <!-- BARRA DE PROGRESO Y NAVEGACIÓN ENTRE JUEGOS -->
+        <div class="ruta-juegos-header">
+          <div class="ruta-info">
+            <span class="ruta-badge"><i class="fa-solid fa-gamepad"></i> Ruta de Aprendizaje Interactivo</span>
+            <span class="ruta-porcentaje" id="rutaPorcentajeText">Progreso de ruta: 0% completado</span>
+          </div>
+
+          <div class="ruta-barra-bg">
+            <div class="ruta-barra-fill" id="rutaBarraFill" style="width: 10%;"></div>
+          </div>
+
+          <div class="ruta-nodos">
+            <a href="juego1.html" class="nodo-juego activo" id="nodo1">
+              <span class="nodo-circulo">1</span>
+              <span class="nodo-titulo">Trivia Cultural</span>
+            </a>
+            <a href="juego2.html" class="nodo-juego" id="nodo2">
+              <span class="nodo-circulo">2</span>
+              <span class="nodo-titulo">Memoria de Símbolos</span>
+            </a>
+            <a href="juego3.html" class="nodo-juego" id="nodo3">
+              <span class="nodo-circulo">3</span>
+              <span class="nodo-titulo">Ordena la Historia</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- ÁREA DINÁMICA DEL JUEGO 1: TRIVIA INTERACTIVA -->
+        <div class="trivia-box" id="triviaBox">
+          
+          <div class="trivia-hud">
+            <div class="hud-item">
+              <i class="fa-solid fa-layer-group"></i>
+              <span id="preguntaContador">Pregunta 1 de 4</span>
+            </div>
+            <div class="hud-item timer-pill" id="timerPill">
+              <i class="fa-solid fa-stopwatch"></i>
+              <span id="tiempoRestante">15s</span>
+            </div>
+            <div class="hud-item score-pill">
+              <i class="fa-solid fa-star"></i>
+              <span id="puntajeActual">0 pts</span>
+            </div>
+          </div>
+
+          <div class="trivia-body" id="triviaBody">
+            <h2 class="trivia-pregunta" id="preguntaTexto">Cargando pregunta...</h2>
+            <div class="trivia-opciones" id="opcionesContainer"></div>
+            <div class="trivia-feedback" id="feedbackBox"></div>
+          </div>
+
+          <div class="trivia-resultado" id="triviaResultado" style="display: none;">
+            <div class="trofeo-icon"><i class="fa-solid fa-trophy"></i></div>
+            <h2 id="resultadoTitulo">¡Nivel 1 Completado!</h2>
+            <p id="resultadoMensaje">Has demostrado un gran conocimiento sobre nuestras raíces.</p>
+            <div class="resultado-stats">
+              <span id="statAciertos">Aciertos: 4/4</span>
+              <span id="statPuntos">Puntaje Final: 400 pts</span>
+            </div>
+            <div class="resultado-acciones">
+              <button type="button" class="btn-juego-secundario" onclick="reiniciarTrivia()">
+                <i class="fa-solid fa-rotate-right"></i> Volver a jugar
+              </button>
+              <a href="juego2.html" class="btn-juego-primario">
+                Siguiente Juego <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CÓDIGO INTEGRADO EN EL MISMO HTML -->
+  <script>
+    const preguntasTradicion = [
+      {
+        pregunta: "¿Cuál es el propósito principal del Intercambio de Imágenes Religiosas en el cantón Paltas?",
+        opciones: [
+          "Fortalecer la fe, la hermandad y la unión entre comunidades y parroquias",
+          "Realizar una competencia deportiva intercolegial",
+          "Subastar obras de arte antiguo al mejor postor",
+          "Sustituir las fiestas cívicas del cantón"
+        ],
+        correcta: 0,
+        explicacion: "¡Exacto! Esta tradición une a las familias y comunidades en torno a la devoción, la hospitalidad y la solidaridad."
+      },
+      {
+        pregunta: "¿Cómo se trasladan tradicionalmente las imágenes sagradas durante el encuentro?",
+        opciones: [
+          "En silencio absoluto sin acompañamiento",
+          "En procesión festiva con cantos, plegarias, música y acompañamiento comunitario",
+          "Únicamente mediante envío privado sin público",
+          "Solo de madrugada sin iluminación"
+        ],
+        correcta: 1,
+        explicacion: "¡Muy bien! Las procesiones llenas de música, oración y alegría marcan el recibimiento y despedida de las imágenes."
+      },
+      {
+        pregunta: "¿Qué valor educativo Marista se refleja directamente en esta tradición paltense?",
+        opciones: [
+          "El individualismo competitivo",
+          "El espíritu de familia, sencillez y amor a María",
+          "El aislamiento cultural",
+          "La memorización mecánica"
+        ],
+        correcta: 1,
+        explicacion: "¡Correcto! El espíritu de familia y la devoción mariana son pilares esenciales tanto en Catacocha como en la pedagogía Marista."
+      },
+      {
+        pregunta: "¿Por qué es importante preservar esta manifestación cultural en las nuevas generaciones?",
+        opciones: [
+          "Porque mantiene viva nuestra identidad histórica y patrimonio inmaterial",
+          "Porque lo exige un reglamento internacional",
+          "Para evitar el uso de tecnología en las aulas",
+          "Porque dura apenas cinco minutos al año"
+        ],
+        correcta: 0,
+        explicacion: "¡Excelente! Conocer y valorar nuestras raíces fortalece la identidad cultural de los estudiantes."
+      }
+    ];
+
+    let idxPregunta = 0;
+    let puntaje = 0;
+    let aciertos = 0;
+    let tiempo = 15;
+    let intervaloTimer = null;
+    let respondida = false;
+
+    function iniciarTrivia() {
+      actualizarBarraRuta();
+      cargarPregunta();
+    }
+
+    function cargarPregunta() {
+      respondida = false;
+      clearInterval(intervaloTimer);
+      tiempo = 15;
+
+      const actual = preguntasTradicion[idxPregunta];
+      document.getElementById('preguntaContador').textContent = `Pregunta ${idxPregunta + 1} de ${preguntasTradicion.length}`;
+      document.getElementById('preguntaTexto').textContent = actual.pregunta;
+
+      const feedbackBox = document.getElementById('feedbackBox');
+      feedbackBox.style.display = 'none';
+
+      const opcionesContainer = document.getElementById('opcionesContainer');
+      opcionesContainer.innerHTML = '';
+
+      const letras = ['A', 'B', 'C', 'D'];
+      actual.opciones.forEach((textoOpcion, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'opcion-btn';
+        btn.innerHTML = `<span class="opcion-letra">${letras[i]}</span> <span>${textoOpcion}</span>`;
+        btn.onclick = () => verificarRespuesta(i, btn);
+        opcionesContainer.appendChild(btn);
+      });
+
+      const avanceParcial = Math.round(((idxPregunta) / preguntasTradicion.length) * 33);
+      actualizarVisualBarra(avanceParcial);
+
+      iniciarTemporizador();
+    }
+
+    function iniciarTemporizador() {
+      const timerEl = document.getElementById('tiempoRestante');
+      const timerPill = document.getElementById('timerPill');
+      timerPill.classList.remove('peligro');
+      timerEl.textContent = `${tiempo}s`;
+
+      intervaloTimer = setInterval(() => {
+        tiempo--;
+        timerEl.textContent = `${tiempo}s`;
+
+        if (tiempo <= 5) {
+          timerPill.classList.add('peligro');
+        }
+
+        if (tiempo <= 0) {
+          clearInterval(intervaloTimer);
+          tiempoAgotado();
+        }
+      }, 1000);
+    }
+
+    function verificarRespuesta(seleccion, botonSeleccionado) {
+      if (respondida) return;
+      respondida = true;
+      clearInterval(intervaloTimer);
+
+      const actual = preguntasTradicion[idxPregunta];
+      const botones = document.querySelectorAll('.opcion-btn');
+      botones.forEach(b => b.disabled = true);
+
+      const feedbackBox = document.getElementById('feedbackBox');
+      feedbackBox.style.display = 'block';
+
+      if (seleccion === actual.correcta) {
+        botonSeleccionado.classList.add('correcta');
+        aciertos++;
+        const bonusTiempo = tiempo * 5;
+        puntaje += (100 + bonusTiempo);
+        document.getElementById('puntajeActual').textContent = `${puntaje} pts`;
+
+        feedbackBox.style.background = '#dcfce7';
+        feedbackBox.style.color = '#14532d';
+        feedbackBox.innerHTML = `<i class="fa-solid fa-circle-check"></i> ${actual.explicacion} (+${100 + bonusTiempo} pts)`;
+      } else {
+        botonSeleccionado.classList.add('incorrecta');
+        botones[actual.correcta].classList.add('correcta');
+
+        feedbackBox.style.background = '#fee2e2';
+        feedbackBox.style.color = '#7f1d1d';
+        feedbackBox.innerHTML = `<i class="fa-solid fa-circle-xmark"></i> ${actual.explicacion}`;
+      }
+
+      setTimeout(siguientePasoTrivia, 2600);
+    }
+
+    function tiempoAgotado() {
+      if (respondida) return;
+      respondida = true;
+
+      const actual = preguntasTradicion[idxPregunta];
+      const botones = document.querySelectorAll('.opcion-btn');
+      botones.forEach(b => b.disabled = true);
+      botones[actual.correcta].classList.add('correcta');
+
+      const feedbackBox = document.getElementById('feedbackBox');
+      feedbackBox.style.display = 'block';
+      feedbackBox.style.background = '#fef3c7';
+      feedbackBox.style.color = '#92400e';
+      feedbackBox.innerHTML = `<i class="fa-solid fa-clock"></i> ¡Se acabó el tiempo! ${actual.explicacion}`;
+
+      setTimeout(siguientePasoTrivia, 2600);
+    }
+
+    function siguientePasoTrivia() {
+      idxPregunta++;
+      if (idxPregunta < preguntasTradicion.length) {
+        cargarPregunta();
+      } else {
+        mostrarResultadosTrivia();
+      }
+    }
+
+    function mostrarResultadosTrivia() {
+      document.getElementById('triviaBody').style.display = 'none';
+      document.querySelector('.trivia-hud').style.display = 'none';
+
+      const resBox = document.getElementById('triviaResultado');
+      resBox.style.display = 'block';
+
+      document.getElementById('statAciertos').textContent = `Aciertos: ${aciertos}/${preguntasTradicion.length}`;
+      document.getElementById('statPuntos').textContent = `Puntaje Final: ${puntaje} pts`;
+
+      localStorage.setItem('juego1_completado', 'true');
+      actualizarBarraRuta();
+    }
+
+    function reiniciarTrivia() {
+      idxPregunta = 0;
+      puntaje = 0;
+      aciertos = 0;
+      document.getElementById('puntajeActual').textContent = '0 pts';
+      document.getElementById('triviaResultado').style.display = 'none';
+      document.getElementById('triviaBody').style.display = 'block';
+      document.querySelector('.trivia-hud').style.display = 'flex';
+      cargarPregunta();
+    }
+
+    function actualizarBarraRuta() {
+      let completados = 0;
+      if (localStorage.getItem('juego1_completado') === 'true') {
+        completados++;
+        const n1 = document.getElementById('nodo1');
+        if (n1) {
+          n1.classList.add('completado');
+          n1.querySelector('.nodo-circulo').innerHTML = '<i class="fa-solid fa-check"></i>';
+        }
+      }
+      if (localStorage.getItem('juego2_completado') === 'true') completados++;
+      if (localStorage.getItem('juego3_completado') === 'true') completados++;
+
+      const porcentaje = Math.round((completados / 3) * 100);
+      actualizarVisualBarra(porcentaje);
+    }
+
+    function actualizarVisualBarra(porcentaje) {
+      const fill = document.getElementById('rutaBarraFill');
+      const txt = document.getElementById('rutaPorcentajeText');
+      if (fill) fill.style.width = `${Math.max(porcentaje, 10)}%`;
+      if (txt) txt.textContent = `Progreso de ruta: ${porcentaje}% completado`;
+    }
+
+    document.addEventListener('DOMContentLoaded', iniciarTrivia);
+  </script>
+
+</body>
+</html>

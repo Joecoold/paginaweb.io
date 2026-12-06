@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tradición | UNL - U.E. Fiscomisional Marista</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Montserrat:wght@700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Barra superior institucional -->
+  <div class="top-accent-bar"></div>
+
+  <header class="institutional-header">
+    <div class="header-container">
+      <!-- Escudo UNL -->
+      <div class="unl-crest-wrapper" title="Universidad Nacional de Loja - Fundada en 1859">
+        <img src="img/LOGO.png" alt="Escudo Oficial Universidad Nacional de Loja" class="unl-crest-img" />
+      </div>
+
+      <!-- Texto Universidad Nacional de Loja -->
+      <div class="unl-name-block">
+        <span>Universidad</span>
+        <span>Nacional</span>
+        <span>de Loja</span>
+      </div>
+
+      <!-- Separador vertical sutil -->
+      <div class="header-divider"></div>
+
+      <!-- Logotipo manuscrito UNL -->
+      <div class="unl-script-logo" aria-label="UNL">
+        <svg viewBox="0 0 175 95" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="script-path"
+            d="M26 24 C20 45, 16 64, 24 68 C32 72, 46 48, 54 26 C49 48, 46 64, 52 68 C57 71, 64 56, 70 36 C67 52, 65 66, 66 68 C73 50, 84 35, 92 38 C98 40, 91 63, 97 67 C104 71, 118 52, 132 14 C124 42, 118 62, 127 67 C135 71, 148 61, 158 51"
+            stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path class="script-underline" d="M12 83 Q88 73 162 79" stroke="#ffffff" stroke-width="4.5"
+            stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <!-- Título de la Carrera -->
+      <div class="career-title-block">
+        <h1>
+          CARRERA DE PEDAGOGÍA DE LAS CIENCIAS<br />
+          EXPERIMENTALES INFORMÁTICA
+        </h1>
+      </div>
+    </div>
+  </header>
+
+  <!-- BARRA DE NAVEGACIÓN CON BOTONES VISIBLES -->
+  <nav class="dynamic-navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-mini-brand" id="navMiniBrand" onclick="window.location.href='index.html'">
+        <span class="mini-badge">UNL</span>
+        <span class="mini-text">Informática Educativa</span>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <div class="nav-magic-line" id="magicLine"></div>
+        <li>
+          <a href="index.html" class="nav-item">
+            <i class="fa-solid fa-house-chimney"></i>
+            <span>Inicio</span>
+          </a>
+        </li>
+        <li>
+          <a href="IE.html" class="nav-item">
+            <i class="fa-solid fa-school"></i>
+            <span>Institución Educativa</span>
+          </a>
+        </li>
+        <li>
+          <a href="tradicion.html" class="nav-item active">
+            <i class="fa-solid fa-landmark"></i>
+            <span>Biblioteca</span>
+          </a>
+        </li>
+        <li>
+          <a href="autores.html" class="nav-item">
+            <i class="fa-solid fa-users-gear"></i>
+            <span>Autores</span>
+          </a>
+        </li>
+        <li>
+          <a href="juegos.html" class="nav-item">
+            <i class="fa-solid fa-users-gear"></i>
+            <span>Juegos interactivos</span>
+          </a>
+        </li>
+      </ul>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+  </nav>
+
+  <!-- CONTENIDO DE TU NUEVA PÁGINA -->
+  <main class="main-viewport">
+    <section class="biblioteca-tradiciones-section">
+
+      <!-- ENCABEZADO SUPERIOR BLANCO -->
+      <div class="biblio-header-card">
+        <h2>Biblioteca de Tradiciones</h2>
+        <p>Explora la tradición de Catacocha y otras historias y leyendas del Ecuador </p>
+      </div>
+
+      <!-- CUADRÍCULA ASIMÉTRICA DE 3 CUADROS -->
+      <div class="biblio-bento-grid">
+
+        <!-- CUADRO 1 (IZQUIERDA GRANDE): Tradición Principal -->
+        <article class="biblio-card biblio-card-large">
+          <div class="biblio-text-center">
+            <h3>Tradición: Intercambio de imagenes religiosas</h3>
+            <p>Relato sagrado custodiado por la fe y las festividades del pueblo paltense</p>
+            <a href="Tradición1.html" class="btn-ver-tradicion"> Ver tradición </a>
+          </div>
+
+          <div class="biblio-large-media">
+            <!-- Cambia "tradicion1.jpg" por tu imagen o pon un <video controls src="..."></video> -->
+            <img src="Gemini_Generated_Image.jpeg" alt="Fiesta de San Marcelino Champagnat"
+              onerror="this.src='https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=80'" />
+          </div>
+        </article>
+
+        <!-- COLUMNA DERECHA: 2 CUADROS APILADOS -->
+        <div class="biblio-right-stack">
+
+          <!-- CUADRO 2 (ARRIBA DERECHA) -->
+          <article class="biblio-card biblio-card-horizontal">
+            <div class="biblio-side-text">
+              <h3> Historia de la Iglesia de Chaguarpamba</h3>
+                <a href="tra2.html" class="btn-ver-tradicion"> Ver historia</a>
+            </div>
+
+            <div class="biblio-large-media">
+            <!-- Cambia "tradicion1.jpg" por tu imagen o pon un <video controls src="..."></video> -->
+            <img src="Chaguar.jpg" alt="Fiesta de San Marcelino Champagnat"
+              onerror="this.src='https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=80'" />
+          </div>
+          </article>
+
+          <!-- CUADRO 3 (ABAJO DERECHA) -->
+          <article class="biblio-card biblio-card-horizontal">
+            <div class="biblio-side-text">
+              <h3>Leyenda el Tesoro del infiernillo</h3>
+              <a href="tra3.html" class="btn-ver-tradicion"> Ver leyenda</a>
+            </div>
+
+            <div class="biblio-large-media">
+            <!-- Cambia "tradicion1.jpg" por tu imagen o pon un <video controls src="..."></video> -->
+            <img src="Tesoro.jpg" alt="Fiesta de San Marcelino Champagnat"
+              onerror="this.src='https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=80'" />
+          </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+    </div>
+  </main>
+  <script src="script.js"></script>
+  
+ <footer class="institutional-footer">
+        <div class="footer-top-wave"></div>
+        <div class="footer-container">
+          <div class="footer-col brand-col">
+            <div class="footer-logos">
+              <span class="footer-unl-badge">UNL</span>
+              <div>
+                <strong>Universidad Nacional de Loja</strong>
+                <small>Fundada en 1859 • Loja, Ecuador</small>
+              </div>
+            </div>
+            <p class="footer-desc">
+              Carrera de Pedagogía de las Ciencias Experimentales Informática. Proyecto académico de difusión cultural
+              sobre la Unidad Educativa Fiscomisional Marista de Catacocha.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Navegación Rápida</h4>
+            <ul>
+              <li><a href="#inicio" onclick="navigateTo('inicio')">Inicio</a></li>
+              <li><a href="#institucion" onclick="navigateTo('institucion')">Institución Educativa</a></li>
+              <li><a href="#tradicion" onclick="navigateTo('tradicion')">Tradición</a></li>
+              <li><a href="#video" onclick="navigateTo('video')">Video de la Tradición</a></li>
+              <li><a href="#autores" onclick="navigateTo('autores')">Autores</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Información Académica</h4>
+            <ul class="contact-list">
+              <li><i class="fa-solid fa-building-columns"></i> Facultad de la Educación, el Arte y la Comunicación</li>
+              <li><i class="fa-solid fa-location-dot"></i> Ciudad Universitaria Guillermo Falconí, Loja</li>
+              <li><i class="fa-solid fa-school"></i> U.E. Fiscomisional Marista - Cantón Paltas</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-bottom-inner">
+            <p>&copy; 2026 <strong>Universidad Nacional de Loja (UNL)</strong> — Carrera de Pedagogía de las Ciencias
+              Experimentales Informática. Todos los derechos reservados.</p>
+            <p class="footer-sub-copy">Desarrollado con fines educativos y de preservación cultural • Catacocha - Loja,
+              Ecuador.</p>
+          </div>
+        </div>
+      </footer>
+
+      <!-- MODAL INTERACTIVO PARA DETALLES -->
+      <div class="custom-modal" id="detailModal" onclick="closeModalOnBg(event)">
+        <div class="modal-card">
+          <button class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+          <div id="modalBodyContent"></div>
+        </div>
+      </div>  
+</html>

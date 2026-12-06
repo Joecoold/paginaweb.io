@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UNL | Pedagogía de las Ciencias Experimentales Informática - U.E. Marista</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Barra superior decorativa institucional -->
+  <div class="top-accent-bar"></div>
+
+  <!-- ENCABEZADO INSTITUCIONAL UNL -->
+  <header class="institutional-header">
+    <div class="header-container">
+      <!-- Escudo UNL -->
+      <div class="unl-crest-wrapper" title="Universidad Nacional de Loja - Fundada en 1859">
+        <img src="img/LOGO.png" alt="Escudo Oficial Universidad Nacional de Loja" class="unl-crest-img" />
+      </div>
+
+      <!-- Texto Universidad Nacional de Loja -->
+      <div class="unl-name-block">
+        <span>Universidad</span>
+        <span>Nacional</span>
+        <span>de Loja</span>
+      </div>
+
+      <!-- Separador vertical sutil -->
+      <div class="header-divider"></div>
+
+      <!-- Logotipo manuscrito UNL -->
+      <div class="unl-script-logo" aria-label="UNL">
+        <svg viewBox="0 0 175 95" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="script-path"
+            d="M26 24 C20 45, 16 64, 24 68 C32 72, 46 48, 54 26 C49 48, 46 64, 52 68 C57 71, 64 56, 70 36 C67 52, 65 66, 66 68 C73 50, 84 35, 92 38 C98 40, 91 63, 97 67 C104 71, 118 52, 132 14 C124 42, 118 62, 127 67 C135 71, 148 61, 158 51"
+            stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path class="script-underline" d="M12 83 Q88 73 162 79" stroke="#ffffff" stroke-width="4.5"
+            stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <!-- Título de la Carrera -->
+      <div class="career-title-block">
+        <h1>
+          CARRERA DE PEDAGOGÍA DE LAS CIENCIAS<br />
+          EXPERIMENTALES INFORMÁTICA
+        </h1>
+      </div>
+    </div>
+  </header>
+
+  <!-- BARRA DE NAVEGACIÓN SÚPER DINÁMICA -->
+  <nav class="dynamic-navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-mini-brand" id="navMiniBrand" onclick="navigateTo('inicio')">
+        <span class="mini-badge">UNL</span>
+        <span class="mini-text">Informática Educativa</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <div class="nav-magic-line" id="magicLine"></div>
+        <li>
+          <a href="index.html" class="nav-item active">
+            <i class="fa-solid fa-house-chimney"></i>
+            <span>Inicio</span>
+          </a>
+        </li>
+        <li>
+          <a href="IE.html" class="nav-item">
+            <i class="fa-solid fa-school"></i>
+            <span>Institución Educativa</span>
+          </a>
+        </li>
+        <li>
+          <a href="tradicion.html" class="nav-item">
+            <i class="fa-solid fa-landmark"></i>
+            <span>Biblioteca</span>
+          </a>
+        </li>
+        <li>
+          <a href="autores.html" class="nav-item">
+            <i class="fa-solid fa-users-gear"></i>
+            <span>Autores</span>
+          </a>
+        </li>
+        <li>
+          <a href="juegos.html" class="nav-item">
+            <i class="fa-solid fa-users-gear"></i>
+            <span>Juegos interactivos</span>
+          </a>
+        </li>
+      </ul>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL DINÁMICO -->
+  <main class="main-viewport">
+
+    <!-- ==================== SECCIÓN 1: INICIO ==================== -->
+    <section id="inicio" class="page-section active-section">
+      <div class="hero-banner">
+        <canvas id="particlesCanvas"></canvas>
+        <div class="hero-content">
+          <div class="hero-pill">
+            <i class="fa-solid fa-graduation-cap"></i> Proyecto de Vinculación con la Sociedad e Identidad Cultural •
+            Loja, Ecuador
+          </div>
+          <h2>Innovación Educativa y <span>Tradición</span></h2>
+          <p>
+            Plataforma interactiva desarrollada por estudiantes de la <strong>Carrera de Pedagogía de las Ciencias
+              Experimentales Informática</strong> de la Universidad Nacional de Loja, dedicada a preservar la memoria
+            histórica, los valores y el legado educativo de la <strong>Unidad Educativa Fiscomisional Marista</strong>
+            de Catacocha.
+          </p>
+        </div>
+        <h2>Cantón Paltas</h2>
+      </div>
+      </div>
+      <section class="cuadros-contenedor">
+
+        <!-- CUADRO 1: Bienvenida centrada -->
+        <div class="cuadro-blanco cuadro-bienvenida">
+          <h2>Bienvenido al cantón Paltas - Catacocha</h2>
+          <p>
+            Catacocha, reconocida como Patrimonio Cultural del Ecuador, se distingue por su riqueza histórica,
+            arquitectura tradicional y paisajes montañosos que la convierten en un destino cultural y educativo
+            fascinante. Su geografía privilegiada en el cantón Paltas y la calidez de su gente fortalecen la identidad
+            de toda la comunidad estudiantil.
+          </p>
+        </div>
+
+        <!-- CUADRO 2: Dividido (Texto a la izquierda + Imagen a la derecha) -->
+        <div class="cuadro-blanco cuadro-ubicacion">
+          <div class="cuadro-texto">
+            <h3>Ubicación</h3>
+            <p>
+              Paltas es un cantón de la provincia de Loja, lleva este nombre por la presencia de la etnia preincaica
+              Palta, que constituye el elemento fundamental de la etnografía e historia provincial.El cantón Paltas,
+              fundado en 1824, está en el centro de la provincia de Loja, con una superficie de 1.124 km². Tiene dos
+              parroquias urbanas: Catacocha y Lourdes y siete parroquias rurales: Cangonamá, Casanga, Guachanamá, Lauro
+              Guerrero, Orianga, San Antonio y Yámana.
+            </p>
+          </div>
+          <div class="cuadro-imagen">
+            <!-- Cambia "catacocha.jpg" por el nombre de tu imagen -->
+            <img src="paltas.jpeg" alt="Vista panorámica de Catacocha" />
+          </div>
+        </div>
+        <!-- CUADRO 3: Dividido (Texto a la izquierda + Imagen a la derecha) -->
+        <div class="cuadro-blanco cuadro-ubicacion">
+          <div class="cuadro-texto">
+            <h3>Escudo</h3>
+            <p>
+              El Escudo del cantón paltas, cuartelado en aspa, trae en azul el Cerro Shiriculapo en cuartel del Jefe y
+              de plata, con un castillo donjonado y mazonado de sable. Un brazo desnudo y armado en el cuartel
+              siniestro, y un brazo vestido y armado en el diestro, cuyas manos convergen en el centro empuñado en aspa,
+              una lanza dentada y un fusil con bayoneta calada. En punta y en sinople una mano en ofrenda de frutas de
+              la tierra. Limita el campo del escudo una bordura de oro de diez rayos e igual número de estrellas una
+              doble que le preside. Lleva como timbre y en la cima, en iguales, una gira con la leyenda cantón Paltas.
+              En oro, y ciñendo la punta una gira así mismo en gules y en oro, con la divisa “Primero entre los
+              primeros”.
+            </p>
+          </div>
+
+          <div class="cuadro-imagen">
+            <!-- Cambia "catacocha.jpg" por el nombre de tu imagen -->
+            <img src="escudo.png" alt="Vista panorámica de Catacocha" />
+          </div>
+        </div>
+        <!-- CUADRO 4: Dividido (Texto a la izquierda + Imagen a la derecha) -->
+        <div class="cuadro-blanco cuadro-ubicacion">
+          <div class="cuadro-texto">
+            <h3>Himno</h3>
+            <p>
+              Fue declarado oficial el 5 de octubre de 1961, durante la administración del Sr. Manuel Ezequiel Guamán
+              Saraguro. Su letra pertenece a Remigio Romero y Cordero y al Hno. Manuel Rodríguez, y su música fue
+              compuesta por el Padre Ernesto Rosa de la V. del C
+            </p>
+          </div>
+          <div class="cuadro-imagen">
+            <div class="yt-audio-box">
+              <div class="yt-audio-header">
+                <i class="fa-brands fa-youtube"></i>
+                <span>Audio</span>
+              </div>
+              <div class="yt-frame-wrapper">
+                <iframe src="Himno.mp4" title="Reproductor de audio YouTube" frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="cuadro-blanco cuadro-ubicacion">
+          <div class="cuadro-texto">
+            <h3> Turismo: Mirador el Shiriculapo </h3>
+            <p>
+              Balcón del Shiry, jefe de la tribu de los Paltas, es un mirador natural formado por una montaña rocosa de
+              granito, cuya pared lateral occidental desciende en forma abrupta y vertical a unos 150 metros de
+              profundidad. Desde el domo superior que semeja a un balcón excavado en la roca, se puede admirar el sitio
+              Playas y el Valle de Casanga; los cerros Guanchuro, Pisaca, Cango, Pilapila y todos los paisajes del
+              entorno de Catacocha.
+            </p>
+          </div>
+
+          <div class="cuadro-imagen">
+            <!-- Cambia "catacocha.jpg" por el nombre de tu imagen -->
+            <img src="Mirador.jpg" alt="Vista panorámica de Catacocha" />
+          </div>
+        </div>
+      </section>
+    </main>
+      <!-- PIE DE PÁGINA CON DERECHOS DE AUTOR -->
+      <footer class="institutional-footer">
+        <div class="footer-top-wave"></div>
+        <div class="footer-container">
+          <div class="footer-col brand-col">
+            <div class="footer-logos">
+              <span class="footer-unl-badge">UNL</span>
+              <div>
+                <strong>Universidad Nacional de Loja</strong>
+                <small>Fundada en 1859 • Loja, Ecuador</small>
+              </div>
+            </div>
+            <p class="footer-desc">
+              Carrera de Pedagogía de las Ciencias Experimentales Informática. Proyecto académico de difusión cultural
+              sobre la Unidad Educativa Fiscomisional Marista de Catacocha.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Navegación Rápida</h4>
+            <ul>
+              <li><a href="#inicio" onclick="navigateTo('inicio')">Inicio</a></li>
+              <li><a href="#institucion" onclick="navigateTo('institucion')">Institución Educativa</a></li>
+              <li><a href="#tradicion" onclick="navigateTo('tradicion')">Tradición</a></li>
+              <li><a href="#video" onclick="navigateTo('video')">Video de la Tradición</a></li>
+              <li><a href="#autores" onclick="navigateTo('autores')">Autores</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Información Académica</h4>
+            <ul class="contact-list">
+              <li><i class="fa-solid fa-building-columns"></i> Facultad de la Educación, el Arte y la Comunicación</li>
+              <li><i class="fa-solid fa-location-dot"></i> Ciudad Universitaria Guillermo Falconí, Loja</li>
+              <li><i class="fa-solid fa-school"></i> U.E. Fiscomisional Marista - Cantón Paltas</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-bottom-inner">
+            <p>&copy; 2026 <strong>Universidad Nacional de Loja (UNL)</strong> — Carrera de Pedagogía de las Ciencias
+              Experimentales Informática. Todos los derechos reservados.</p>
+            <p class="footer-sub-copy">Desarrollado con fines educativos y de preservación cultural • Catacocha - Loja,
+              Ecuador.</p>
+          </div>
+        </div>
+      </footer>
+
+      <!-- MODAL INTERACTIVO PARA DETALLES -->
+      <div class="custom-modal" id="detailModal" onclick="closeModalOnBg(event)">
+        <div class="modal-card">
+          <button class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+          <div id="modalBodyContent"></div>
+        </div>
+      </div>  
+  </body>
+</html>
